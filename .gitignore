@@ -1,0 +1,17 @@
+node_modules
+dist
+dist-ssr
+*.log
+.lighthouseci
+qa/*.json
+qa/slices
+materiali/
+redirect-gh-pages
+
+# file locali, mai nel repository pubblico
+.qa-vietati.txt
+.env
+.env.*
+# screenshot dei controlli: si rigenerano con npm run qa
+qa/
+tsconfig.tsbuildinfo

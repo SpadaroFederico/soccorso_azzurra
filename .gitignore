@@ -15,3 +15,5 @@ redirect-gh-pages
 # screenshot dei controlli: si rigenerano con npm run qa
 qa/
 tsconfig.tsbuildinfo
+# emulatore locale di Cloudflare
+.wrangler/

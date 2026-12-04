@@ -1,1 +1,0 @@
-import{a as e}from"./Faq-BDO1kMXH.js";import{r as t}from"./ServicePage-DcD4kZ5T.js";import{f as n}from"./figma-D3cv02Rk.js";var r=n();function i(){return(0,r.jsx)(t,{service:e})}export{i as ItaliaEstero};

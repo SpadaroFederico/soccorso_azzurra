@@ -15,7 +15,8 @@
     "qa:checks": "node scripts/qa-checks.mjs",
     "qa:section": "node scripts/qa-section.mjs",
     "qa:lighthouse": "node scripts/lighthouse.mjs",
-    "og": "node scripts/og-image.mjs"
+    "og": "node scripts/og-image.mjs",
+    "qa:seo": "node scripts/qa-seo.mjs"
   },
   "dependencies": {
     "motion": "^14.10.1",

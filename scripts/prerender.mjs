@@ -100,7 +100,7 @@ const urls = PAGES.filter((p) => !p.noindex)
 writeFileSync(resolve(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`);
 /**
  * robots.txt: tutto aperto, motori di ricerca e assistenti con IA compresi (obiettivo: farsi trovare e consigliare).
- * Content-Signal (contentsignals.org, proposto da Cloudflare): sì a ricerca, risposte delle IA e addestramento.
+ * Solo direttive standard (User-agent, Allow, Sitemap): Search Console segnala quelle che non conosce (niente Content-Signal).
  * I bot con IA sono nominati uno per uno perché alcuni hosting li bloccano di default: qui il permesso è esplicito.
  * Su Cloudflare vanno spenti il robots.txt gestito e il blocco dei bot IA (PUBBLICAZIONE.md), che altrimenti lo cambiano.
  */
@@ -132,7 +132,6 @@ writeFileSync(
     'Allow: /',
     '',
     'User-agent: *',
-    'Content-Signal: search=yes, ai-input=yes, ai-train=yes',
     'Allow: /',
     '',
     `Sitemap: ${SITE_URL}/sitemap.xml`,
@@ -194,6 +193,14 @@ writeFileSync(
     '  Cache-Control: public, max-age=2592000',
     '',
   ].join(NL),
+);
+
+// _routes.json: il middleware (functions/_middleware.js: www → dominio, noindex su pages.dev) gira solo su pagine
+// e file di testo; immagini, font, script e icone vanno serviti direttamente, senza consumare richieste delle Functions
+const staticRoot = readdirSync(dist).filter((f) => /\.(png|jpe?g|webp|avif|svg|ico|webmanifest)$/.test(f));
+writeFileSync(
+  resolve(dist, '_routes.json'),
+  JSON.stringify({ version: 1, include: ['/*'], exclude: [`${BASE}assets/*`, `${BASE}img/*`, ...staticRoot.map((f) => BASE + f)] }, null, 2) + '\n',
 );
 
 if (existsSync('dist-ssr')) rmSync('dist-ssr', { recursive: true, force: true });

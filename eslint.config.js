@@ -16,5 +16,7 @@ export default tseslint.config(
       'react-refresh/only-export-components': 'off',
     },
   },
+  // Cloudflare Pages Functions (ambiente Workers)
+  { files: ['functions/**/*.js'], extends: [js.configs.recommended], languageOptions: { globals: globals.serviceworker } },
   { files: ['scripts/**/*.mjs'], extends: [js.configs.recommended], languageOptions: { globals: { ...globals.node, ...globals.browser } } },
 );

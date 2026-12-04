@@ -29,6 +29,7 @@ npm run preview                               # http://127.0.0.1:4173/ (serve la
 | `npm run qa:shots` | solo screenshot (viewport e `--page=/percorso` come argomenti) |
 | `npm run qa:checks` | menu mobile, reduced motion, tastiera, a11y, `tel:`, WhatsApp, meta e JSON-LD su tutte le pagine |
 | `npm run qa:section -- "#dove-operiamo" 390 1440` | screenshot di una sola sezione, per iterare |
+| `npm run qa:seo` | controllo SEO della build come la legge Google (senza server): canonical, sitemap, link interni, JSON-LD, robots, 404, favicon |
 | `npm run qa:lighthouse` | Lighthouse mobile sulle pagine indicizzabili |
 | `npm run og` | rigenera `public/og.jpg` fotografando la hero (con l'anteprima attiva) |
 
@@ -44,7 +45,7 @@ Il sito è su **https://soccorsoazzurra.it**: dominio Aruba, DNS e hosting su Cl
 | Node | 22 (da `.node-version`) |
 | Variabili d'ambiente | nessuna |
 
-Ogni push su `main` pubblica il sito. La build scrive anche `_headers` (sicurezza e cache), `robots.txt`, `sitemap.xml` e `llms.txt`. Impostazioni da accendere e spegnere, controlli e passi per Google e Bing: `PUBBLICAZIONE.md`.
+Ogni push su `main` pubblica il sito. `functions/_middleware.js` porta `www` e `http` sul dominio e mette `noindex` su `*.pages.dev`. La build scrive anche `_headers` (sicurezza e cache), `_routes.json`, `robots.txt`, `sitemap.xml` e `llms.txt`. Impostazioni da accendere e spegnere, controlli e passi per Google e Bing: `PUBBLICAZIONE.md`.
 
 Il repository è pubblico: `.env`, `.qa-vietati.txt` (nomi che non vanno sul sito) e gli screenshot `qa/` restano solo in locale.
 

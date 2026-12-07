@@ -17,7 +17,7 @@ Il sito non inventa nulla. Qui c'è tutto ciò che manca o va confermato, e dove
 | Foto per il carosello e la pagina Foto | `src/data/gallery.ts`, `src/data/photos.ts` | **Fatto (15/11/2026)**: 6 foto vere del cliente (la hero e 5 arrivate a 960×480). Se arrivano gli originali più grandi (almeno 1600×2000 o il file del telefono), si sostituiscono in `/photos`. La foto dell'evento a Taranto (`materiali/manifestazione-taranto-con-scritte.webp`) non è usata per le scritte Instagram sopra: serve la versione senza |
 | Chi siamo: RUNTS (anno 2006 confermato dal cliente il 14/11/2026) | `src/data/about.ts`, JSON-LD `foundingDate` in `src/components/Seo.tsx` | Dal testo del cliente (13/11/2026), non trovati online. **Da confermare** l'iscrizione al RUNTS come ODV; se possibile, il numero di iscrizione da aggiungere al footer. Il nome del responsabile presente nel testo non è stato pubblicato (regola di progetto) |
 | Numero di mezzi, anni di attività, prezzi, recensioni | — | Non pubblicati. Le recensioni vanno raccolte vere (vedi Google Business Profile) |
-| Testi di privacy e cookie | `src/pages/Legal.tsx` | Sono **bozze** in `noindex`. Vanno completate e verificate da un legale: basi giuridiche, tempi di conservazione, fornitori di hosting e moduli |
+| Testi di privacy e cookie | `src/pages/Legal.tsx` | Sono **bozze** (indicizzabili dal 7/12/2026, senza segnaposto visibili). Vanno completate e verificate da un legale: basi giuridiche, tempi di conservazione, fornitori di hosting e moduli |
 
 ## 2. Da chiarire con il cliente
 

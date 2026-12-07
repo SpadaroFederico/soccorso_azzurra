@@ -45,7 +45,7 @@ Il sito è su **https://soccorsoazzurra.it**: dominio Aruba, DNS e hosting su Cl
 | Node | 22 (da `.node-version`) |
 | Variabili d'ambiente | nessuna |
 
-Ogni push su `main` pubblica il sito. `functions/_middleware.js` porta `www` e `http` sul dominio e mette `noindex` su `*.pages.dev`. La build scrive anche `_headers` (sicurezza e cache), `_routes.json`, `robots.txt`, `sitemap.xml` e `llms.txt`. Impostazioni da accendere e spegnere, controlli e passi per Google e Bing: `PUBBLICAZIONE.md`.
+Ogni push su `main` pubblica il sito. `functions/_middleware.js` porta `www`, `http` e `soccorso-azzurra.pages.dev` sul dominio e mette `noindex` solo sulle anteprime dei deploy. La build scrive anche `_headers` (sicurezza e cache), `_routes.json`, `robots.txt`, `sitemap.xml` e `llms.txt`. Impostazioni da accendere e spegnere, controlli e passi per Google e Bing: `PUBBLICAZIONE.md`.
 
 Il repository è pubblico: `.env`, `.qa-vietati.txt` (nomi che non vanno sul sito) e gli screenshot `qa/` restano solo in locale.
 

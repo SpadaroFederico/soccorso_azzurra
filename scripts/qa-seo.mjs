@@ -63,6 +63,7 @@ for (const f of files) {
 
   // indicizzabile ⇔ in sitemap
   const inSitemap = sitemapUrls.includes(url);
+  check(!noindex, `${tag} indicizzabile (nessun noindex: Search Console lo segnalerebbe come errore se richiesto)`);
   check(noindex ? !inSitemap : inSitemap, `${tag} ${noindex ? 'noindex e fuori dalla sitemap' : 'indicizzabile e nella sitemap'}`);
 
   // link interni: devono puntare a URL finali, senza redirect

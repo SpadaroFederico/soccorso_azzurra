@@ -10,12 +10,12 @@ Non c'è niente da configurare a mano per la SEO.
 | --- | --- | --- |
 | Dominio unico `https://soccorsoazzurra.it` | `SITE.defaultUrl`, `scripts/prerender.mjs` | canonical, Open Graph, JSON-LD, sitemap, robots.txt, llms.txt e manifest |
 | `www` e `http` portati sul dominio | `functions/_middleware.js` | 301 su `https://soccorsoazzurra.it`, stesso percorso: nessuna Redirect Rule da creare |
-| Indirizzo tecnico `*.pages.dev` | `functions/_middleware.js` | `X-Robots-Tag: noindex`: nessun duplicato in Search Console |
+| Indirizzo tecnico `soccorso-azzurra.pages.dev` | `functions/_middleware.js` | 301 sul dominio, come `www`; solo le anteprime dei deploy (`<id>.soccorso-azzurra.pages.dev`) hanno `X-Robots-Tag: noindex` |
 | URL puliti | Cloudflare Pages | `/pagina.html` e `/pagina/` portano a `/pagina` (308), come nei canonical |
 | Pagina 404 vera | `dist/404.html` | stato 404 e `noindex`: niente «soft 404» |
 | Intestazioni di sicurezza e cache | `dist/_headers` | CSP, HSTS, nosniff, `frame-ancestors 'none'`, cache lunga per `/assets` |
 | Middleware solo sulle pagine | `dist/_routes.json` | immagini, font e script serviti direttamente |
-| Sitemap e robots | `dist/sitemap.xml`, `dist/robots.txt` | solo le 9 pagine indicizzabili; robots aperto a Google e ai bot delle IA, con la riga `Sitemap` |
+| Sitemap e robots | `dist/sitemap.xml`, `dist/robots.txt` | tutte le 11 pagine, privacy e cookie comprese (nessuna pagina in `noindex` tranne la 404); robots aperto a Google e ai bot delle IA, con la riga `Sitemap` |
 | Favicon per i risultati di Google | `favicon.ico` (48 px), `icon-192.png` | quadrata, multipla di 48 px come chiede Google |
 | Vecchia anteprima su GitHub Pages | ramo `gh-pages` | ogni pagina rimanda subito alla stessa pagina su `soccorsoazzurra.it` (canonical + refresh) |
 
@@ -53,7 +53,8 @@ Il 4/12/2026 passavano tutti i 136 controlli.
 3. Facoltativo, accelera: **Controllo URL** → *Richiedi indicizzazione* per la home e le 5 pagine dei trasporti.
 
 Cosa aspettarsi nel rapporto «Pagine», tutto normale e non da correggere:
-- `/privacy` e `/cookie` in «Esclusa tramite tag noindex»: è voluto;
+- nessuna pagina deve comparire in «Esclusa tramite tag noindex». Se compare, è un controllo vecchio (prima del 7/12/2026): *Controllo URL* → *Testa URL live* deve dire «L'URL può essere indicizzato», poi *Richiedi indicizzazione*. Va controllato su `https://soccorsoazzurra.it/...`, non su `pages.dev` o `github.io`;
+- `soccorso-azzurra.pages.dev` non è una proprietà da aggiungere: rimanda al dominio;
 - eventuali indirizzi `www` o `http` in «Pagina con reindirizzamento»: è il redirect verso il dominio;
 - `spadarofederico.github.io` non è una proprietà da aggiungere: rimanda da solo al dominio.
 

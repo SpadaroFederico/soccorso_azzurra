@@ -102,16 +102,14 @@ export const PAGES: PageMeta[] = [
     path: '/privacy',
     label: 'Privacy',
     title: 'Informativa privacy | Soccorso Azzurra',
-    description: 'Informativa sul trattamento dei dati personali di Soccorso Azzurra (bozza in attesa di revisione legale).',
-    noindex: true,
+    description: 'Come Soccorso Azzurra tratta i dati personali di chi chiama, scrive su WhatsApp o invia una candidatura, e come esercitare i propri diritti.',
   },
   {
     key: 'cookie',
     path: '/cookie',
     label: 'Cookie',
     title: 'Cookie policy | Soccorso Azzurra',
-    description: 'Informazioni sui cookie usati dal sito di Soccorso Azzurra (bozza in attesa di revisione legale).',
-    noindex: true,
+    description: 'Il sito di Soccorso Azzurra non usa cookie di profilazione né statistiche: qui trovi i soli dati tecnici salvati nel browser e come cancellarli.',
   },
 ];
 

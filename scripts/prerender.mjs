@@ -141,7 +141,7 @@ writeFileSync(
 
 // llms.txt (llmstxt.org): sintesi del sito per gli assistenti con IA, dalle stesse fonti delle pagine (title, description, FAQ)
 const home = PAGES.find((p) => p.path === '/');
-const pageLines = PAGES.filter((p) => !p.noindex && p.path !== '/').map(
+const pageLines = PAGES.filter((p) => !p.noindex && p.path !== '/' && !['privacy', 'cookie'].includes(p.key)).map(
   (p) => `- [${p.title.replace(/ \| Soccorso Azzurra$/, '')}](${SITE_URL}${p.path}): ${p.description}`,
 );
 writeFileSync(

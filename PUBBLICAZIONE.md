@@ -17,7 +17,7 @@ Non c'è niente da configurare a mano per la SEO.
 | Middleware solo sulle pagine | `dist/_routes.json` | immagini, font e script serviti direttamente |
 | Sitemap e robots | `dist/sitemap.xml`, `dist/robots.txt` | 10 pagine, privacy compresa; solo la cookie policy e la 404 sono in `noindex`; robots aperto a Google e ai bot delle IA, con la riga `Sitemap` |
 | Favicon per i risultati di Google | `favicon.ico` (48 px), `icon-192.png` | quadrata, multipla di 48 px come chiede Google |
-| Vecchia anteprima su GitHub Pages | ramo `gh-pages` | ogni pagina rimanda subito alla stessa pagina su `soccorsoazzurra.it` (canonical + refresh) |
+| Un solo ramo | `main` | GitHub Pages e il ramo `gh-pages` eliminati il 7/12/2026: i vecchi indirizzi github.io danno 404 e Google li toglie da solo |
 
 Il controllo prima di ogni pubblicazione è `npm run build && npm run qa:seo`. Legge la build come Google e verifica:
 - canonical e og:url uguali all'URL finale;
@@ -57,7 +57,7 @@ Cosa aspettarsi nel rapporto «Pagine», tutto normale e non da correggere:
 - `soccorso-azzurra.pages.dev` non è una proprietà da aggiungere: rimanda al dominio;
 - «Scansionata, ma attualmente non indicizzata» non è un errore tecnico: Google ha letto la pagina e deciderà più avanti. Su un sito nuovo succede per settimane; si accelera con *Richiedi indicizzazione* e con i link dal Profilo dell'attività su Google;
 - eventuali indirizzi `www` o `http` in «Pagina con reindirizzamento»: è il redirect verso il dominio;
-- `spadarofederico.github.io` non è una proprietà da aggiungere: rimanda da solo al dominio.
+- `spadarofederico.github.io` non è una proprietà da aggiungere: non esiste più.
 
 ## Consigliato, fuori dal sito
 

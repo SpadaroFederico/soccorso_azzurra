@@ -6,7 +6,6 @@ dist-ssr
 qa/*.json
 qa/slices
 materiali/
-redirect-gh-pages
 
 # file locali, mai nel repository pubblico
 .qa-vietati.txt

@@ -110,6 +110,7 @@ export const PAGES: PageMeta[] = [
     label: 'Cookie',
     title: 'Cookie policy | Soccorso Azzurra',
     description: 'Il sito di Soccorso Azzurra non usa cookie di profilazione né statistiche: qui trovi i soli dati tecnici salvati nel browser e come cancellarli.',
+    noindex: true,
   },
 ];
 

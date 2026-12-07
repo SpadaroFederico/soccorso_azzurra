@@ -15,7 +15,7 @@ Non c'è niente da configurare a mano per la SEO.
 | Pagina 404 vera | `dist/404.html` | stato 404 e `noindex`: niente «soft 404» |
 | Intestazioni di sicurezza e cache | `dist/_headers` | CSP, HSTS, nosniff, `frame-ancestors 'none'`, cache lunga per `/assets` |
 | Middleware solo sulle pagine | `dist/_routes.json` | immagini, font e script serviti direttamente |
-| Sitemap e robots | `dist/sitemap.xml`, `dist/robots.txt` | tutte le 11 pagine, privacy e cookie comprese (nessuna pagina in `noindex` tranne la 404); robots aperto a Google e ai bot delle IA, con la riga `Sitemap` |
+| Sitemap e robots | `dist/sitemap.xml`, `dist/robots.txt` | 10 pagine, privacy compresa; solo la cookie policy e la 404 sono in `noindex`; robots aperto a Google e ai bot delle IA, con la riga `Sitemap` |
 | Favicon per i risultati di Google | `favicon.ico` (48 px), `icon-192.png` | quadrata, multipla di 48 px come chiede Google |
 | Vecchia anteprima su GitHub Pages | ramo `gh-pages` | ogni pagina rimanda subito alla stessa pagina su `soccorsoazzurra.it` (canonical + refresh) |
 
@@ -53,8 +53,9 @@ Il 4/12/2026 passavano tutti i 136 controlli.
 3. Facoltativo, accelera: **Controllo URL** → *Richiedi indicizzazione* per la home e le 5 pagine dei trasporti.
 
 Cosa aspettarsi nel rapporto «Pagine», tutto normale e non da correggere:
-- nessuna pagina deve comparire in «Esclusa tramite tag noindex». Se compare, è un controllo vecchio (prima del 7/12/2026): *Controllo URL* → *Testa URL live* deve dire «L'URL può essere indicizzato», poi *Richiedi indicizzazione*. Va controllato su `https://soccorsoazzurra.it/...`, non su `pages.dev` o `github.io`;
+- in «Esclusa tramite tag noindex» deve esserci solo `/cookie` (voluto). Se compare un'altra pagina, è un controllo vecchio (prima del 7/12/2026): *Controllo URL* → *Testa URL live* deve dire «L'URL può essere indicizzato», poi *Richiedi indicizzazione*. Va controllato su `https://soccorsoazzurra.it/...`, non su `pages.dev` o `github.io`;
 - `soccorso-azzurra.pages.dev` non è una proprietà da aggiungere: rimanda al dominio;
+- «Scansionata, ma attualmente non indicizzata» non è un errore tecnico: Google ha letto la pagina e deciderà più avanti. Su un sito nuovo succede per settimane; si accelera con *Richiedi indicizzazione* e con i link dal Profilo dell'attività su Google;
 - eventuali indirizzi `www` o `http` in «Pagina con reindirizzamento»: è il redirect verso il dominio;
 - `spadarofederico.github.io` non è una proprietà da aggiungere: rimanda da solo al dominio.
 

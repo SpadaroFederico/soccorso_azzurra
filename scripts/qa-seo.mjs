@@ -63,7 +63,8 @@ for (const f of files) {
 
   // indicizzabile ⇔ in sitemap
   const inSitemap = sitemapUrls.includes(url);
-  check(!noindex, `${tag} indicizzabile (nessun noindex: Search Console lo segnalerebbe come errore se richiesto)`);
+  // noindex ammesso solo sulla cookie policy (scelta del 7/12/2026); ogni altro noindex è un errore
+  check(!noindex || path === '/cookie', `${tag} ${noindex ? 'noindex voluto (cookie policy)' : 'indicizzabile'}`);
   check(noindex ? !inSitemap : inSitemap, `${tag} ${noindex ? 'noindex e fuori dalla sitemap' : 'indicizzabile e nella sitemap'}`);
 
   // link interni: devono puntare a URL finali, senza redirect

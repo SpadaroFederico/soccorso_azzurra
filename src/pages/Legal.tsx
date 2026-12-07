@@ -8,7 +8,7 @@ import { withBase } from '../lib/url';
  * Informativa privacy (art. 13 GDPR) e cookie policy, scritte sui trattamenti reali del sito:
  * nessun database, nessun cookie di profilazione o statistica, candidatura con due bottoni che aprono WhatsApp o la posta con il messaggio già scritto.
  * Struttura come i generatori di policy (iubenda e simili); i punti [DA ...] sono in DA-COMPLETARE.md.
- * Indicizzabili e nella sitemap (7/12/2026): nessuna pagina del sito in noindex tranne la 404.
+ * Privacy indicizzabile e nella sitemap; cookie policy in noindex (7/12/2026). Nessun'altra pagina è in noindex, tranne la 404.
  */
 const UPDATED = '12 novembre 2026';
 

@@ -161,6 +161,14 @@ export const TRASFERIMENTI: ServiceData = {
         'Li facciamo in tutta la Puglia e fuori regione, anche di notte e nei festivi.',
       ],
     },
+    {
+      h2: 'Come viaggia il paziente durante il trasferimento',
+      body: [
+        'In barella se è allettato o non può stare seduto, in carrozzina se sta seduto ma non cammina. Quando chiami ci dici come sta e decidiamo insieme il mezzo giusto.',
+        'Lo prendiamo nel reparto di partenza e lo lasciamo solo quando è nel reparto della struttura di arrivo, insieme ai documenti che ci consegnano alla partenza.',
+        'Se il trasferimento è lungo, in un’altra regione o all’estero, l’equipaggio resta con lui per tutto il viaggio.',
+      ],
+    },
   ],
   faqs: [
     {
@@ -170,6 +178,14 @@ export const TRASFERIMENTI: ServiceData = {
     {
       q: 'Chi si accorda con la struttura di arrivo?',
       a: 'Di solito la famiglia o il reparto di partenza. Se preferisci, dacci il numero del reparto di arrivo e lo chiamiamo noi.',
+    },
+    {
+      q: 'Un familiare può viaggiare con il paziente durante il trasferimento?',
+      a: 'Di solito sì, un familiare può salire a bordo e restare con lui fino alla struttura di arrivo. Diccelo quando prenoti.',
+    },
+    {
+      q: 'Fate trasferimenti verso strutture di altre regioni?',
+      a: 'Sì. Partiamo da Grottaglie e portiamo il paziente in qualsiasi regione d’Italia e anche all’estero.',
     },
   ],
   whatsappText: 'Buongiorno, vorrei organizzare un trasferimento in ambulanza tra due strutture.',
